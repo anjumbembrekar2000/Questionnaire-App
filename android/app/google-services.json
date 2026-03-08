@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245604807349",
+    "project_id": "quistionaryapp",
+    "storage_bucket": "quistionaryapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245604807349:android:e0d09df93a0f64311204fc",
+        "android_client_info": {
+          "package_name": "com.example.questionnaire_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJWLWnmkdWDZHWeiS_2iHFKG3dAVP6VZM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
